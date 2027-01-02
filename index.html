@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="dark" data-style="synthwave">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zaxaromy's Macro v1.2.0</title>
+  <title>Zaxaromy's Macro v2.0.0</title>
   <link rel="icon" type="image/png" href="./logo.png" />
   <link rel="shortcut icon" href="./favicon.ico" />
-  <meta name="description" content="Fast, standalone native Rust macro for Roblox. Download v1.2.0 free or join the Discord to upgrade." />
-  <meta property="og:title" content="Zaxaromy's Macro v1.2.0" />
-  <meta property="og:description" content="Fast, standalone native Rust macro for Roblox. Download v1.2.0 free or join the Discord to upgrade." />
-  <meta name="theme-color" content="#F2C14E" />
+  <meta name="description" content="Fast, standalone native Rust macro for Roblox. Download v2.0.0 free or join the Discord to upgrade." />
+  <meta property="og:title" content="Zaxaromy's Macro v2.0.0" />
+  <meta property="og:description" content="Fast, standalone native Rust macro for Roblox. Download v2.0.0 free or join the Discord to upgrade." />
+  <meta name="theme-color" content="#8B5CF6" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Oxanium:wght@600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       /* Exact Light Mode Neo-Brutalist palette from Zaxaromy's Macro */
@@ -877,6 +877,392 @@
         display: none;
       }
     }
+
+    /* ======================================================================
+       VIBRANT SYNTHWAVE STYLE OVERRIDES (Dark & Light — matches v2.0.0 macro)
+       ====================================================================== */
+    [data-style="synthwave"][data-theme="dark"] {
+      --bg: #110D22;
+      --card: #1A1434;
+      --ink: #FAF8FF;
+      --line: #452D78;
+      --muted: #A99ED0;
+      --yellow: #FDE047;
+      --pink: #FF2E93;
+      --cyan: #22D3EE;
+      --mint: #34D399;
+      --red: #FB7185;
+      --on-accent: #110D22;
+      --discord: #5865F2;
+      --discord-ink: #FFFFFF;
+      --sw-surface-btn: #261E47;
+      --sw-hdr-grad: linear-gradient(100deg, #FF2E93 0%, #8B5CF6 54%, #06B6D4 100%);
+      --sw-sec1-grad: linear-gradient(90deg, #06B6D4, #3B82F6);
+      --sw-sec2-grad: linear-gradient(90deg, #FF2E93, #A855F7);
+      --sw-cta-grad: linear-gradient(105deg, #24194A 0%, #1F1B4D 52%, #17274E 100%);
+      --sw-pink-grad: linear-gradient(135deg, #FF2E93, #A855F7);
+      --sw-cyan-grad: linear-gradient(135deg, #22D3EE, #3B82F6);
+      --sw-yel-grad: linear-gradient(135deg, #FDE047, #FB923C);
+      --sw-mint-grad: linear-gradient(135deg, #34D399, #10B981);
+      --sw-discord-grad: linear-gradient(135deg, #5865F2, #8B5CF6);
+      --sw-card-shadow: 0 12px 32px rgba(5, 2, 16, 0.55);
+      --sw-glow-pink: 0 6px 22px rgba(255, 46, 147, 0.36);
+      --sw-glow-cyan: 0 6px 20px rgba(34, 211, 238, 0.28);
+      --sw-glow-mint: 0 6px 20px rgba(52, 211, 153, 0.28);
+      --sw-glow-yel: 0 6px 20px rgba(251, 146, 60, 0.28);
+      --sw-glow-discord: 0 6px 20px rgba(88, 101, 242, 0.38);
+      --sw-pill-cyan-ink: #071422;
+      --sw-pill-mint-ink: #032217;
+      --sw-cta-ink: #FAF8FF;
+      --sw-cta-border: rgba(56, 189, 248, 0.5);
+    }
+
+    [data-style="synthwave"][data-theme="light"] {
+      --bg: #F6F1FF;
+      --card: #FFFFFF;
+      --ink: #1F153B;
+      --line: #DECFFF;
+      --muted: #6C5E96;
+      --yellow: #FACC15;
+      --pink: #FF2E93;
+      --cyan: #22D3EE;
+      --mint: #34D399;
+      --red: #F43F5E;
+      --on-accent: #1F153B;
+      --discord: #5865F2;
+      --discord-ink: #FFFFFF;
+      --sw-surface-btn: #F1EAFF;
+      --sw-hdr-grad: linear-gradient(100deg, #FF2E93 0%, #7C3AED 54%, #06B6D4 100%);
+      --sw-sec1-grad: linear-gradient(90deg, #06B6D4, #3B82F6);
+      --sw-sec2-grad: linear-gradient(90deg, #FF2E93, #9333EA);
+      --sw-cta-grad: linear-gradient(105deg, #FCE7F3 0%, #EDE9FE 52%, #E0F2FE 100%);
+      --sw-pink-grad: linear-gradient(135deg, #FF2E93, #9333EA);
+      --sw-cyan-grad: linear-gradient(135deg, #22D3EE, #3B82F6);
+      --sw-yel-grad: linear-gradient(135deg, #FACC15, #FB923C);
+      --sw-mint-grad: linear-gradient(135deg, #34D399, #10B981);
+      --sw-discord-grad: linear-gradient(135deg, #5865F2, #7C3AED);
+      --sw-card-shadow: 0 12px 30px rgba(109, 40, 217, 0.11);
+      --sw-glow-pink: 0 6px 18px rgba(255, 46, 147, 0.30);
+      --sw-glow-cyan: 0 6px 16px rgba(59, 130, 246, 0.25);
+      --sw-glow-mint: 0 6px 16px rgba(16, 185, 129, 0.25);
+      --sw-glow-yel: 0 6px 16px rgba(251, 146, 60, 0.26);
+      --sw-glow-discord: 0 6px 18px rgba(88, 101, 242, 0.30);
+      --sw-pill-cyan-ink: #FFFFFF;
+      --sw-pill-mint-ink: #FFFFFF;
+      --sw-cta-ink: #1F153B;
+      --sw-cta-border: #C4B5FD;
+    }
+
+    [data-style="synthwave"] body {
+      font-family: "Oxanium", "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(255, 46, 147, 0.16), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(6, 182, 212, 0.16), transparent 38%),
+        radial-gradient(circle at 50% 85%, rgba(139, 92, 246, 0.14), transparent 44%);
+      background-size: 100% 100%;
+      background-attachment: fixed;
+    }
+
+    [data-style="synthwave"] header {
+      background: var(--sw-hdr-grad);
+      border-bottom: 1.5px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 6px 28px rgba(139, 92, 246, 0.32);
+      color: #FFFFFF;
+    }
+
+    [data-style="synthwave"] .brand,
+    [data-style="synthwave"] .nav-link {
+      color: #FFFFFF;
+      text-shadow: 0 1px 6px rgba(10, 5, 25, 0.35);
+    }
+
+    [data-style="synthwave"] .nav-link {
+      border-radius: 8px;
+      border-width: 1px;
+    }
+
+    [data-style="synthwave"] .nav-link:hover {
+      border-color: rgba(255, 255, 255, 0.38);
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    [data-style="synthwave"] .ver-pill {
+      background: rgba(17, 13, 34, 0.45);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      border-radius: 999px;
+      box-shadow: none;
+    }
+
+    [data-style="synthwave"] .nb-card {
+      border-width: 1.5px;
+      border-radius: 16px;
+      box-shadow: var(--sw-card-shadow);
+    }
+
+    [data-style="synthwave"] .nb-btn {
+      border-width: 1px;
+      border-radius: 10px;
+      box-shadow: none;
+      letter-spacing: 0.04em;
+      transition: transform 0.12s ease, box-shadow 0.15s ease, filter 0.12s ease;
+    }
+
+    [data-style="synthwave"] .nb-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(139, 92, 246, 0.25);
+      filter: brightness(1.08);
+    }
+
+    [data-style="synthwave"] .nb-btn:active {
+      transform: translateY(1px);
+      box-shadow: none;
+    }
+
+    [data-style="synthwave"] .btn-pink {
+      background: var(--sw-pink-grad);
+      color: #FFFFFF;
+      border-color: rgba(249, 168, 212, 0.55);
+      box-shadow: var(--sw-glow-pink);
+    }
+    [data-style="synthwave"] .btn-pink:hover { box-shadow: 0 10px 28px rgba(255, 46, 147, 0.48); }
+
+    [data-style="synthwave"] .btn-cyan {
+      background: var(--sw-cyan-grad);
+      color: var(--sw-pill-cyan-ink);
+      border-color: rgba(125, 211, 252, 0.55);
+      box-shadow: var(--sw-glow-cyan);
+    }
+    [data-style="synthwave"] .btn-cyan:hover { box-shadow: 0 10px 26px rgba(34, 211, 238, 0.42); }
+
+    [data-style="synthwave"] .btn-yellow {
+      background: var(--sw-yel-grad);
+      color: #241000;
+      border-color: rgba(254, 240, 138, 0.55);
+      box-shadow: var(--sw-glow-yel);
+    }
+
+    [data-style="synthwave"] .btn-mint {
+      background: var(--sw-mint-grad);
+      color: var(--sw-pill-mint-ink);
+      border-color: rgba(110, 231, 183, 0.55);
+      box-shadow: var(--sw-glow-mint);
+    }
+
+    [data-style="synthwave"] .btn-discord {
+      background: var(--sw-discord-grad);
+      color: #FFFFFF;
+      border-color: rgba(196, 181, 253, 0.5);
+      box-shadow: var(--sw-glow-discord);
+    }
+
+    [data-style="synthwave"] .btn-card {
+      background: var(--sw-surface-btn);
+      color: var(--ink);
+      border-color: var(--line);
+    }
+
+    [data-style="synthwave"] header .btn-card {
+      background: rgba(17, 13, 34, 0.52);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.32);
+    }
+
+    [data-style="synthwave"] .btn-lg {
+      border-width: 1.5px;
+      border-radius: 12px;
+    }
+
+    [data-style="synthwave"] .hero-stripe {
+      background: var(--sw-sec1-grad);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 999px;
+      box-shadow: var(--sw-glow-cyan);
+      padding: 6px 14px;
+    }
+
+    [data-style="synthwave"] .stat-chip {
+      background: var(--sw-surface-btn);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 13px;
+    }
+
+    [data-style="synthwave"] .download-box {
+      border-width: 1.5px;
+      border-radius: 14px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    [data-style="synthwave"] .paid-nudge {
+      border-top: 1px solid var(--line);
+    }
+
+    [data-style="synthwave"] .trust-tag {
+      background: var(--sw-mint-grad);
+      color: var(--sw-pill-mint-ink);
+      border: none;
+      border-radius: 999px;
+      padding: 5px 12px;
+    }
+
+    [data-style="synthwave"] .trust-link {
+      color: var(--cyan);
+    }
+    [data-style="synthwave"][data-theme="light"] .trust-link {
+      color: #7C3AED;
+    }
+
+    [data-style="synthwave"] .sec-bar {
+      border: none;
+      border-radius: 10px;
+      color: #FFFFFF;
+      box-shadow: var(--sw-card-shadow);
+      padding: 9px 18px;
+      letter-spacing: 0.06em;
+    }
+
+    [data-style="synthwave"] .bar-yellow { background: var(--sw-hdr-grad); }
+    [data-style="synthwave"] .bar-cyan { background: var(--sw-sec1-grad); }
+    [data-style="synthwave"] .bar-mint { background: var(--sw-mint-grad); color: var(--sw-pill-mint-ink); }
+    [data-style="synthwave"] .bar-pink { background: var(--sw-sec2-grad); }
+
+    [data-style="synthwave"] .tier-card {
+      overflow: hidden;
+    }
+
+    [data-style="synthwave"] .tier-head {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+    }
+
+    [data-style="synthwave"] .tier-head.free { background: var(--sw-sec1-grad); }
+    [data-style="synthwave"] .tier-head.paid { background: var(--sw-sec2-grad); }
+
+    [data-style="synthwave"] .tier-badge {
+      background: rgba(17, 13, 34, 0.48);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 999px;
+    }
+
+    [data-style="synthwave"] .tier-foot {
+      border-top: 1px solid var(--line);
+    }
+
+    [data-style="synthwave"] .mark {
+      border: none;
+      border-radius: 7px;
+    }
+    [data-style="synthwave"] .mark-yes { background: var(--sw-mint-grad); color: var(--sw-pill-mint-ink); }
+    [data-style="synthwave"] .mark-pro { background: var(--sw-yel-grad); color: #241000; }
+    [data-style="synthwave"] .mark-no { background: linear-gradient(135deg, #FB7185, #E11D48); color: #FFFFFF; }
+
+    [data-style="synthwave"] .table-wrap {
+      overflow-x: auto;
+    }
+
+    [data-style="synthwave"] thead th:first-child {
+      border-top-left-radius: 14px;
+    }
+
+    [data-style="synthwave"] thead th:last-child {
+      border-top-right-radius: 14px;
+    }
+
+    [data-style="synthwave"] th,
+    [data-style="synthwave"] td {
+      border-bottom: 1px solid var(--line);
+    }
+
+    [data-style="synthwave"] thead th {
+      background: var(--sw-hdr-grad);
+      color: #FFFFFF;
+      border-bottom: none;
+    }
+
+    [data-style="synthwave"] .pill {
+      border: none;
+      border-radius: 999px;
+      padding: 4px 11px;
+    }
+    [data-style="synthwave"] .pill-yes { background: var(--sw-mint-grad); color: var(--sw-pill-mint-ink); }
+    [data-style="synthwave"] .pill-pro { background: var(--sw-pink-grad); color: #FFFFFF; }
+    [data-style="synthwave"] .pill-no { background: var(--sw-surface-btn); color: var(--muted); border: 1px solid var(--line); }
+
+    [data-style="synthwave"] .step-num,
+    [data-style="synthwave"] .kbd {
+      background: var(--sw-yel-grad);
+      color: #241000;
+      border: none;
+      border-radius: 7px;
+      box-shadow: none;
+    }
+
+    [data-style="synthwave"] .v-num {
+      background: var(--sw-sec1-grad);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 7px;
+    }
+
+    [data-style="synthwave"] .code-row {
+      border-width: 1px;
+      border-radius: 10px;
+    }
+
+    [data-style="synthwave"] .copy-btn {
+      box-shadow: none;
+      border-width: 1px;
+      border-radius: 8px;
+    }
+
+    [data-style="synthwave"] .cta-card {
+      background: var(--sw-cta-grad);
+      color: var(--sw-cta-ink);
+      border: 1.5px solid var(--sw-cta-border);
+      border-radius: 18px;
+      box-shadow: var(--sw-card-shadow);
+    }
+
+    [data-style="synthwave"] .cta-paid-block {
+      border-top: 1px solid var(--line);
+    }
+
+    [data-style="synthwave"] .dl-modal {
+      border-width: 1.5px;
+      border-color: rgba(236, 72, 153, 0.55);
+      border-radius: 16px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65), 0 0 36px rgba(236, 72, 153, 0.28);
+      overflow: hidden;
+    }
+
+    [data-style="synthwave"] .dl-modal-head {
+      background: var(--sw-hdr-grad);
+      color: #FFFFFF;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    [data-style="synthwave"] .dl-modal-close {
+      background: rgba(17, 13, 34, 0.5);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 8px;
+      box-shadow: none;
+    }
+    [data-style="synthwave"] .dl-modal-close:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: none;
+      box-shadow: none;
+    }
+
+    [data-style="synthwave"] footer a {
+      color: var(--cyan);
+    }
+    [data-style="synthwave"][data-theme="light"] footer a {
+      color: #7C3AED;
+    }
   </style>
 </head>
 <body>
@@ -886,7 +1272,7 @@
     <div class="container nav-inner">
       <a class="brand" href="#">
         <span class="brand-title">Zaxaromy's Macro</span>
-        <span class="ver-pill mono">v1.2.0</span>
+        <span class="ver-pill mono">v2.0.0</span>
       </a>
       <div class="nav-actions">
         <a class="nav-link" href="#tiers">Free vs Paid</a>
@@ -894,6 +1280,7 @@
         <a class="nav-link" href="#setup">Quick Start</a>
         <a class="nav-link" href="#verify">Verify</a>
         <a class="nav-link" href="#download">Download</a>
+        <button id="styleToggle" class="nb-btn btn-card theme-btn" type="button">NEO-BRUTAL MODE</button>
         <button id="themeToggle" class="nb-btn btn-card theme-btn" type="button">LIGHT MODE</button>
       </div>
     </div>
@@ -913,25 +1300,26 @@
         </p>
 
         <div class="stat-row mono">
-          <span class="stat-chip">Under 1 MB Standalone .EXE</span>
+          <span class="stat-chip">~1.1 MB Standalone .EXE</span>
+          <span class="stat-chip">Synthwave &amp; Neo-Brutal UI</span>
+          <span class="stat-chip">Custom Hotkeys</span>
           <span class="stat-chip">No Folder Required</span>
           <span class="stat-chip">Windows 10 / 11 (64-bit)</span>
-          <span class="stat-chip">Light &amp; Dark UI</span>
           <span class="stat-chip">Zero Dependencies</span>
         </div>
 
         <div class="download-box">
           <div class="download-row">
             <!-- Swap href to a GitHub Releases URL if you host the .exe externally -->
-            <a class="nb-btn btn-pink btn-lg" href="./zaxaromy_v1.2.0.exe" download="zaxaromy_v1.2.0.exe">
-              &#11015; Download Free Version (v1.2.0)
+            <a class="nb-btn btn-pink btn-lg" href="./zaxaromy_v2.0.0.exe" download="zaxaromy_v2.0.0.exe">
+              &#11015; Download Free Version (v2.0.0)
             </a>
-            <span class="file-meta mono">zaxaromy_v1.2.0.exe &bull; Free Forever</span>
+            <span class="file-meta mono">zaxaromy_v2.0.0.exe &bull; Free Forever</span>
           </div>
 
           <div class="trust-strip">
             <span class="trust-tag mono">&#10003; 100% Offline &bull; Zero Network Access</span>
-            <a class="trust-link mono" href="https://www.virustotal.com/gui/file/8b38acdf77c4b2eef235053ea645453c37a5f1cea3ce419975ad8ae019dfe6db" target="_blank" rel="noopener noreferrer">
+            <a class="trust-link mono" href="https://www.virustotal.com/gui/file/b7c29e486e4e67257b4b172cb2470092673307481cf4fcceb90c86300e00bd5a" target="_blank" rel="noopener noreferrer">
               View VirusTotal Scan &nearr;
             </a>
             <a class="trust-link mono" href="#verify">How to Verify SHA-256 &darr;</a>
@@ -956,27 +1344,28 @@
         <article class="nb-card tier-card">
           <div class="tier-head free">
             <span class="tier-name">Free Version</span>
-            <span class="tier-badge mono">$0 &bull; v1.2.0</span>
+            <span class="tier-badge mono">$0 &bull; v2.0.0</span>
           </div>
           <div class="tier-body">
             <p class="tier-desc">
               Everything you need for hands-free Quick Play matches, smart rarity selection,
-              arena voting, and daily reward claiming &mdash; completely free.
+              arena voting, custom hotkeys, and dual UI styles &mdash; completely free.
             </p>
             <ul class="feature-list">
-              <li><span class="mark mark-yes">&#10003;</span><span><strong>Auto Queue (Quick Play)</strong> with <span class="mono">LEAVE + INVITE</span> confirmation failsafe &amp; auto-retry</span></li>
-              <li><span class="mark mark-yes">&#10003;</span><span><strong>Auto Ball Picker</strong> across all 8 rarities (Secret to Rare) with fast + hover fallback scan</span></li>
+              <li><span class="mark mark-yes">&#10003;</span><span><strong>Auto Queue (Quick Play)</strong> with <span class="mono">LEAVE + INVITE</span> confirmation failsafe, auto-retry &amp; play-button mouse park</span></li>
+              <li><span class="mark mark-yes">&#10003;</span><span><strong>Auto Ball Picker</strong> across all 9 rarities (Limited to Rare) with fast + hover fallback scan</span></li>
               <li><span class="mark mark-yes">&#10003;</span><span><strong>Custom Ball Priority &amp; Reroll Rules</strong> (choose exact order and KEEP / REROLL per rarity)</span></li>
               <li><span class="mark mark-yes">&#10003;</span><span><strong>Auto PICK ANY</strong> with customizable 1&ndash;21 slot selector &amp; grid verification</span></li>
-              <li><span class="mark mark-yes">&#10003;</span><span><strong>Auto Arena Vote &amp; Auto Lock Aim</strong> with configurable map click delay</span></li>
+              <li><span class="mark mark-yes">&#10003;</span><span><strong>Auto Arena Vote, Auto Lock Aim &amp; Auto Attack</strong> &mdash; votes map, clicks Lock Aim, and fast-scans (100ms) to press <span class="mono">ATTACK!</span> the instant it appears</span></li>
               <li><span class="mark mark-yes">&#10003;</span><span><strong>Smart In-Match Detection</strong> (skips lobby scans mid-match for minimal CPU load)</span></li>
               <li><span class="mark mark-yes">&#10003;</span><span><strong>Auto-Claim Daily Rewards &amp; Dismiss Notify Me</strong> popups</span></li>
+              <li><span class="mark mark-yes">&#10003;</span><span><strong>Custom Global Hotkeys &amp; Auto-Pause Off Roblox</strong> &mdash; rebind all 4 keys (great for 60% keyboards) and optionally auto-pause when leaving Roblox</span></li>
               <li><span class="mark mark-yes">&#10003;</span><span><strong>No Folder Required &amp; One-Click GET LOGS</strong> &mdash; drop the <span class="mono">.exe</span> anywhere (even straight on Desktop); settings &amp; logs stay tucked away in AppData with automatic update sync</span></li>
-              <li><span class="mark mark-yes">&#10003;</span><span><strong>Full Customization &amp; Monitoring:</strong> timings with range highlights, Text Size (0/1), Image Tolerances with previews, live Status Panel (<span class="mono">ON/OFF</span> + <span class="mono">LOBBY/IN MATCH</span>), Light &amp; Dark mode</span></li>
+              <li><span class="mark mark-yes">&#10003;</span><span><strong>Dual UI Styles &amp; Collapsible Status Panel:</strong> switch between <strong>Vibrant Synthwave</strong> &amp; <strong>Neo-Brutalist</strong> (Dark/Light), collapse Status Panel (<span class="mono">&minus; / +</span>), timings, Display Size (0/1) &amp; Image Tolerances</span></li>
             </ul>
           </div>
           <div class="tier-foot">
-            <a class="nb-btn btn-cyan" href="./zaxaromy_v1.2.0.exe" download="zaxaromy_v1.2.0.exe">
+            <a class="nb-btn btn-cyan" href="./zaxaromy_v2.0.0.exe" download="zaxaromy_v2.0.0.exe">
               &#11015; Download Free (.EXE)
             </a>
           </div>
@@ -990,15 +1379,17 @@
           </div>
           <div class="tier-body">
             <p class="tier-desc">
-              Built for full 24/7 AFK grinding. Includes every feature in the Free version,
-              plus automated disconnect recovery, Wheel of Fortune farming, and priority access.
+              Built for full 24/7 AFK grinding and full visual personalization. Includes every
+              feature in the Free version, plus automated recovery, live stats, and custom UI themes.
             </p>
             <ul class="feature-list">
-              <li><span class="mark mark-yes">&#10003;</span><span><strong>Everything in the Free Version</strong> (all auto-queue, ball picking, PICK ANY, reroll, arena vote &amp; UI features)</span></li>
+              <li><span class="mark mark-yes">&#10003;</span><span><strong>Everything in the Free Version</strong> (all auto-queue, ball picking, PICK ANY, reroll, custom hotkeys &amp; dual UI features)</span></li>
               <li><span class="mark mark-pro">&#9733;</span><span><strong>Auto Chrome Rejoin (24/7 AFK Recovery)</strong> &mdash; automatically detects Roblox crashes/disconnects and rejoins via Chrome</span></li>
               <li><span class="mark mark-pro">&#9733;</span><span><strong>Auto Wheel of Fortune</strong> &mdash; automatically detects, opens, spins, and collects Wheel of Fortune rewards in the lobby</span></li>
               <li><span class="mark mark-pro">&#9733;</span><span><strong>Live Session Stats (STATS Tab)</strong> &mdash; tracks uptime, matches played, rerolls, PICK ANY count, dailies claimed &amp; full rarity haul breakdown</span></li>
               <li><span class="mark mark-pro">&#9733;</span><span><strong>Custom Arena Vote Choice</strong> &mdash; pick Left, Middle, Right, Random, or Off instead of Free's fixed middle-map vote</span></li>
+              <li><span class="mark mark-pro">&#9733;</span><span><strong>Curated Theme Packs &amp; Custom Color/Gradient Builder</strong> &mdash; 1-click color packs for both Synthwave &amp; Neo-Brutalist, custom hex colors &amp; shareable Discord theme codes</span></li>
+              <li><span class="mark mark-pro">&#9733;</span><span><strong>Corner Style, Font Picker &amp; Status Panel Opacity</strong> &mdash; customize corner roundness, choose embedded fonts, and adjust Status Panel transparency over Roblox</span></li>
               <li><span class="mark mark-pro">&#9733;</span><span><strong>Early Access to New Game Modes</strong> &mdash; upcoming Quick 2v2, Ranked, and future premium automation updates</span></li>
               <li><span class="mark mark-pro">&#9733;</span><span><strong>Hardware-Bound License &amp; Priority Discord Support</strong> &mdash; direct help, faster bug fixes, and feature voting</span></li>
             </ul>
@@ -1029,8 +1420,8 @@
             <tr class="cat-row"><td colspan="3">Auto Gameplay</td></tr>
             <tr>
               <td>
-                <span class="feat-title">Auto Ball Selection (8 Rarities)</span>
-                <span class="feat-sub">Reads Secret, Transcendent, Primordial, Godly, Exotic, Legendary, Elite &amp; Rare with fast + hover fallback</span>
+                <span class="feat-title">Auto Ball Selection (9 Rarities)</span>
+                <span class="feat-sub">Reads Limited, Secret, Transcendent, Primordial, Godly, Exotic, Legendary, Elite &amp; Rare with fast + hover fallback</span>
               </td>
               <td><span class="pill pill-yes">Included</span></td>
               <td><span class="pill pill-yes">Included</span></td>
@@ -1038,7 +1429,7 @@
             <tr>
               <td>
                 <span class="feat-title">Custom Ball Priority &amp; Reroll Rules</span>
-                <span class="feat-sub">Reorder all 8 rarities and set individual KEEP / REROLL toggles</span>
+                <span class="feat-sub">Reorder all 9 rarities and set individual KEEP / REROLL toggles</span>
               </td>
               <td><span class="pill pill-yes">Included</span></td>
               <td><span class="pill pill-yes">Included</span></td>
@@ -1053,8 +1444,8 @@
             </tr>
             <tr>
               <td>
-                <span class="feat-title">Non-Blocking Auto Arena Vote &amp; Lock Aim</span>
-                <span class="feat-sub">Votes middle map after configurable delay and auto-clicks Lock Aim</span>
+                <span class="feat-title">Non-Blocking Auto Arena Vote, Lock Aim &amp; 100ms Auto Attack</span>
+                <span class="feat-sub">Votes middle map after configurable delay, clicks Lock Aim, and polls every 100ms mid-match to press ATTACK! immediately</span>
               </td>
               <td><span class="pill pill-yes">Included</span></td>
               <td><span class="pill pill-yes">Included</span></td>
@@ -1121,8 +1512,16 @@
             <tr class="cat-row"><td colspan="3">Controls, UI &amp; Diagnostics</td></tr>
             <tr>
               <td>
-                <span class="feat-title">Global Hotkeys &amp; One-Click 800&times;600 Resize</span>
-                <span class="feat-sub">F1 Start/Stop, F2 Resize Roblox, F3 Settings, F5/F12 Exit</span>
+                <span class="feat-title">Custom Global Hotkeys &amp; One-Click 800&times;600 Resize</span>
+                <span class="feat-sub">Default F1 Start/Stop, F2 Resize, F3 Settings, F5 Exit &mdash; rebindable to any F-key, nav/numpad key, or Ctrl/Alt/Shift combo</span>
+              </td>
+              <td><span class="pill pill-yes">Included</span></td>
+              <td><span class="pill pill-yes">Included</span></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="feat-title">Auto-Pause When Off Roblox</span>
+                <span class="feat-sub">Optional toggle that pauses automatically if you switch to another window or Roblox closes</span>
               </td>
               <td><span class="pill pill-yes">Included</span></td>
               <td><span class="pill pill-yes">Included</span></td>
@@ -1130,7 +1529,7 @@
             <tr>
               <td>
                 <span class="feat-title">Timing Controls, Display Size (0/1) &amp; Image Tolerances</span>
-                <span class="feat-sub">Instant auto-save settings with live embedded template previews</span>
+                <span class="feat-sub">Instant auto-save settings with red out-of-range highlights and live embedded template previews</span>
               </td>
               <td><span class="pill pill-yes">Included</span></td>
               <td><span class="pill pill-yes">Included</span></td>
@@ -1145,8 +1544,16 @@
             </tr>
             <tr>
               <td>
-                <span class="feat-title">Floating Status Panel, Logs &amp; Light/Dark Mode</span>
-                <span class="feat-sub">Always-on-top live ON/OFF &amp; LOBBY/IN MATCH monitor, Activity &amp; Errors tabs, macro_logs.txt rotation, flicker-free themes</span>
+                <span class="feat-title">Dual UI Styles (Synthwave &amp; Neo-Brutalist) + Dark/Light Mode</span>
+                <span class="feat-sub">Instant switch between Vibrant Synthwave (Oxanium) and Neo-Brutalist (Space Grotesk) with embedded fonts</span>
+              </td>
+              <td><span class="pill pill-yes">Included</span></td>
+              <td><span class="pill pill-yes">Included</span></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="feat-title">Collapsible Floating Status Panel (&minus; / +) &amp; Live Logs</span>
+                <span class="feat-sub">Always-on-top live ON/OFF &amp; LOBBY/IN MATCH monitor, Activity &amp; Errors tabs, slim 48px collapsed strip, non-activating clicks</span>
               </td>
               <td><span class="pill pill-yes">Included</span></td>
               <td><span class="pill pill-yes">Included</span></td>
@@ -1155,6 +1562,30 @@
               <td>
                 <span class="feat-title">Live Session Stats (STATS Tab)</span>
                 <span class="feat-sub">Tracks uptime, matches played, rerolls used, PICK ANY triggers, dailies claimed &amp; rarity haul breakdown</span>
+              </td>
+              <td><span class="pill pill-no">&mdash;</span></td>
+              <td><span class="pill pill-pro">Paid Only</span></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="feat-title">Curated Color &amp; Theme Packs (Synthwave &amp; Neo-Brutalist)</span>
+                <span class="feat-sub">1-click presets like Cyber Sunset, Aurora, Blood Moon, Royal Gold, Toxic Acid, Sakura &amp; Comic Monochrome</span>
+              </td>
+              <td><span class="pill pill-no">&mdash;</span></td>
+              <td><span class="pill pill-pro">Paid Only</span></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="feat-title">Custom Color / Gradient Builder &amp; Shareable Theme Codes</span>
+                <span class="feat-sub">Pick custom hex/RGB colors for headers, accents &amp; borders and share 1-line theme codes in Discord</span>
+              </td>
+              <td><span class="pill pill-no">&mdash;</span></td>
+              <td><span class="pill pill-pro">Paid Only</span></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="feat-title">Corner Radius, Font Picker &amp; Status Panel Transparency</span>
+                <span class="feat-sub">Choose Sharp/Crisp/Rounded corners, pick embedded fonts independently, and set Status Panel opacity (50%&ndash;100%)</span>
               </td>
               <td><span class="pill pill-no">&mdash;</span></td>
               <td><span class="pill pill-pro">Paid Only</span></td>
@@ -1180,7 +1611,7 @@
         <div class="nb-card step-card">
           <span class="step-num mono">STEP 1</span>
           <h3>Download &amp; Run Anywhere</h3>
-          <p>Download <span class="mono">zaxaromy_v1.2.0.exe</span> anywhere &mdash; even straight onto your Desktop. No folder needed; settings and logs stay tucked away in AppData, and click <strong>GET LOGS</strong> in Settings anytime.</p>
+          <p>Download <span class="mono">zaxaromy_v2.0.0.exe</span> anywhere &mdash; even straight onto your Desktop. No folder needed; settings and logs stay tucked away in AppData, and click <strong>GET LOGS</strong> in Settings anytime.</p>
         </div>
         <div class="nb-card step-card">
           <span class="step-num mono">STEP 2</span>
@@ -1195,7 +1626,7 @@
       </div>
 
       <div class="nb-card hotkey-bar">
-        <strong class="mono">HOTKEYS:</strong>
+        <strong class="mono">DEFAULT HOTKEYS (CUSTOMIZABLE):</strong>
         <div class="hotkey-items">
           <span class="hk"><span class="kbd mono">F1</span> Start / Stop</span>
           <span class="hk"><span class="kbd mono">F2</span> Resize Roblox (800&times;600)</span>
@@ -1219,15 +1650,15 @@
               Match the hash below against both your downloaded file and the VirusTotal report.
             </p>
           </div>
-          <a class="nb-btn btn-mint" href="https://www.virustotal.com/gui/file/8b38acdf77c4b2eef235053ea645453c37a5f1cea3ce419975ad8ae019dfe6db" target="_blank" rel="noopener noreferrer">
+          <a class="nb-btn btn-mint" href="https://www.virustotal.com/gui/file/b7c29e486e4e67257b4b172cb2470092673307481cf4fcceb90c86300e00bd5a" target="_blank" rel="noopener noreferrer">
             VirusTotal Report &nearr;
           </a>
         </div>
 
         <div>
-          <div class="mono" style="font-size: 0.78rem; font-weight: 800; color: var(--muted); margin-bottom: 6px;">OFFICIAL SHA-256 (zaxaromy_v1.2.0.exe):</div>
+          <div class="mono" style="font-size: 0.78rem; font-weight: 800; color: var(--muted); margin-bottom: 6px;">OFFICIAL SHA-256 (zaxaromy_v2.0.0.exe):</div>
           <div class="code-row">
-            <span class="code-text mono" id="shaText">8b38acdf77c4b2eef235053ea645453c37a5f1cea3ce419975ad8ae019dfe6db</span>
+            <span class="code-text mono" id="shaText">b7c29e486e4e67257b4b172cb2470092673307481cf4fcceb90c86300e00bd5a</span>
             <button class="nb-btn btn-yellow copy-btn" type="button" data-copy-target="shaText">COPY HASH</button>
           </div>
         </div>
@@ -1235,13 +1666,13 @@
         <div>
           <div class="mono" style="font-size: 0.78rem; font-weight: 800; color: var(--muted); margin-bottom: 8px;">HOW TO CHECK IT ON WINDOWS (15 SECONDS):</div>
           <ol class="verify-steps">
-            <li><span class="v-num mono">1</span><span>Open the folder where you saved <span class="mono">zaxaromy_v1.2.0.exe</span>, click the top address bar, type <span class="mono">cmd</span>, and press <strong>Enter</strong>.</span></li>
+            <li><span class="v-num mono">1</span><span>Open the folder where you saved <span class="mono">zaxaromy_v2.0.0.exe</span>, click the top address bar, type <span class="mono">cmd</span>, and press <strong>Enter</strong>.</span></li>
             <li>
               <span class="v-num mono">2</span>
               <div style="flex: 1; min-width: 0;">
                 <div style="margin-bottom: 6px;">Paste and run this built-in Windows command:</div>
                 <div class="code-row">
-                  <span class="code-text mono" id="cmdText">certutil -hashfile zaxaromy_v1.2.0.exe SHA256</span>
+                  <span class="code-text mono" id="cmdText">certutil -hashfile zaxaromy_v2.0.0.exe SHA256</span>
                   <button class="nb-btn btn-cyan copy-btn" type="button" data-copy-target="cmdText">COPY COMMAND</button>
                 </div>
               </div>
@@ -1260,8 +1691,8 @@
           Grab the standalone Free version below &mdash; no installation, no AutoHotkey required, works out of the box.
         </p>
 
-        <a class="nb-btn btn-pink btn-lg" href="./zaxaromy_v1.2.0.exe" download="zaxaromy_v1.2.0.exe">
-          &#11015; Download Free Version (v1.2.0)
+        <a class="nb-btn btn-pink btn-lg" href="./zaxaromy_v2.0.0.exe" download="zaxaromy_v2.0.0.exe">
+          &#11015; Download Free Version (v2.0.0)
         </a>
 
         <div class="cta-paid-block">
@@ -1296,18 +1727,18 @@
           <a class="nb-btn btn-discord btn-lg" href="https://discord.gg/EY7YEZhKWZ" target="_blank" rel="noopener noreferrer">
             Join the Discord Server &rarr;
           </a>
-          <a id="dlModalContinue" class="nb-btn btn-pink" href="./zaxaromy_v1.2.0.exe" download="zaxaromy_v1.2.0.exe" data-direct-download="true">
-            &#11015; Continue to Download (v1.2.0)
+          <a id="dlModalContinue" class="nb-btn btn-pink" href="./zaxaromy_v2.0.0.exe" download="zaxaromy_v2.0.0.exe" data-direct-download="true">
+            &#11015; Continue to Download (v2.0.0)
           </a>
         </div>
-        <div class="dl-modal-note mono">zaxaromy_v1.2.0.exe &bull; Free Standalone .EXE</div>
+        <div class="dl-modal-note mono">zaxaromy_v2.0.0.exe &bull; Free Standalone .EXE</div>
       </div>
     </div>
   </div>
 
   <footer>
     <div class="container">
-      Zaxaromy's Macro <span class="mono">v1.2.0</span> &bull;
+      Zaxaromy's Macro <span class="mono">v2.0.0</span> &bull;
       <a href="https://discord.gg/EY7YEZhKWZ" target="_blank" rel="noopener noreferrer">Discord Community</a>
     </div>
   </footer>
@@ -1316,9 +1747,21 @@
     (function () {
       const root = document.documentElement;
       const btn = document.getElementById("themeToggle");
-      const saved = localStorage.getItem("zaxaromy_theme");
+      const styleBtn = document.getElementById("styleToggle");
+      function safeGet(key) {
+        try { return localStorage.getItem(key); } catch (_) { return null; }
+      }
+      function safeSet(key, val) {
+        try { localStorage.setItem(key, val); } catch (_) {}
+      }
+
+      const saved = safeGet("zaxaromy_theme");
       if (saved === "light" || saved === "dark") {
         root.setAttribute("data-theme", saved);
+      }
+      const savedStyle = safeGet("zaxaromy_style");
+      if (savedStyle === "synthwave" || savedStyle === "neo") {
+        root.setAttribute("data-style", savedStyle);
       }
 
       function syncButton() {
@@ -1326,14 +1769,27 @@
         btn.textContent = isDark ? "LIGHT MODE" : "DARK MODE";
       }
 
+      function syncStyleButton() {
+        const isSynth = root.getAttribute("data-style") !== "neo";
+        styleBtn.textContent = isSynth ? "NEO-BRUTAL MODE" : "SYNTHWAVE MODE";
+      }
+
       btn.addEventListener("click", function () {
         const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
         root.setAttribute("data-theme", next);
-        localStorage.setItem("zaxaromy_theme", next);
+        safeSet("zaxaromy_theme", next);
         syncButton();
       });
 
+      styleBtn.addEventListener("click", function () {
+        const next = root.getAttribute("data-style") === "neo" ? "synthwave" : "neo";
+        root.setAttribute("data-style", next);
+        safeSet("zaxaromy_style", next);
+        syncStyleButton();
+      });
+
       syncButton();
+      syncStyleButton();
 
       const dlModal = document.getElementById("dlModal");
       const dlModalClose = document.getElementById("dlModalClose");
@@ -1389,13 +1845,15 @@
       });
 
       document.querySelectorAll("[data-copy-target]").forEach(function (copyBtn) {
+        copyBtn.dataset.origLabel = copyBtn.textContent;
         copyBtn.addEventListener("click", function () {
           const el = document.getElementById(copyBtn.getAttribute("data-copy-target"));
           if (!el) return;
-          const orig = copyBtn.textContent;
+          const orig = copyBtn.dataset.origLabel;
           const finish = function () {
             copyBtn.textContent = "COPIED!";
-            setTimeout(function () { copyBtn.textContent = orig; }, 1400);
+            clearTimeout(copyBtn._resetTimer);
+            copyBtn._resetTimer = setTimeout(function () { copyBtn.textContent = orig; }, 1400);
           };
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(el.textContent.trim()).then(finish).catch(finish);
